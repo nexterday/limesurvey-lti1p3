@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document>
+ <LimeSurveyDocType>Question</LimeSurveyDocType>
+ <DBVersion>640</DBVersion>
+ <languages><language>en</language></languages>
+ <questions>
+  <fields><fieldname>qid</fieldname><fieldname>parent_qid</fieldname><fieldname>sid</fieldname><fieldname>gid</fieldname><fieldname>type</fieldname><fieldname>title</fieldname><fieldname>other</fieldname><fieldname>mandatory</fieldname><fieldname>question_order</fieldname><fieldname>scale_id</fieldname><fieldname>same_default</fieldname><fieldname>relevance</fieldname></fields>
+  <rows><row><qid>1</qid><parent_qid>0</parent_qid><sid>1</sid><gid>1</gid><type>N</type><title>POINTS</title><other>N</other><mandatory>N</mandatory><question_order>1</question_order><scale_id>0</scale_id><same_default>0</same_default><relevance>1</relevance></row></rows>
+ </questions>
+ <question_l10ns>
+  <fields><fieldname>id</fieldname><fieldname>qid</fieldname><fieldname>question</fieldname><fieldname>help</fieldname><fieldname>language</fieldname></fields>
+  <rows><row><id>1</id><qid>1</qid><question><![CDATA[How many points?]]></question><help></help><language>en</language></row></rows>
+ </question_l10ns>
+</document>

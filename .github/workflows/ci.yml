@@ -1,0 +1,124 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_call:
+  workflow_dispatch:
+  schedule:
+    # New versions of LimeSurvey and new security notices.
+    - cron: '23 4 * * 1'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  code:
+    name: Code (PHP ${{ matrix.php }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.1', '8.2', '8.3', '8.4', '8.5']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: curl, mbstring, openssl, sodium
+          coverage: none
+          ini-values: error_reporting=E_ALL, display_errors=On, zend.assertions=1
+      - run: composer validate --strict
+      - run: composer install --no-interaction --no-progress
+      - run: composer audit
+      - name: Syntax
+        run: find Lti1p3Tool.php src views tests -name '*.php' -print0 | xargs -0 -n1 -P4 php -l > /dev/null
+      - name: Coding style
+        run: php vendor/bin/phpcs
+      - name: Static analysis
+        run: php -d memory_limit=1G vendor/bin/phpstan analyse --no-progress
+      - name: Unit tests
+        run: php vendor/bin/phpunit --testsuite unit
+
+  integration:
+    name: Integration (${{ matrix.name }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { server: ls7, name: 'LimeSurvey 7, MariaDB' }
+          - { server: ls6, name: 'LimeSurvey 6, PostgreSQL' }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
+        with: { php-version: '8.3', coverage: none }
+      - run: composer install --no-interaction --no-progress
+      - run: bin/test-env up
+      - name: Prepare LimeSurvey
+        run: |
+          for _ in $(seq 1 60); do
+            if bin/ls-exec "$SERVER" curl -fsS -o /dev/null http://localhost:8080/index.php/admin; then break; fi
+            sleep 3
+          done
+          bin/ls-exec "$SERVER" php /plugin/tests/Support/setup.php
+        env: { SERVER: '${{ matrix.server }}' }
+      - run: bin/test integration "$SERVER"
+        env: { SERVER: '${{ matrix.server }}' }
+      - name: Logs
+        if: failure()
+        run: docker compose -f tests/env/compose.yaml logs --no-color --tail 200 "$SERVER" proxy platform
+        env: { SERVER: '${{ matrix.server }}' }
+
+  security:
+    name: Security
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { fetch-depth: 0, persist-credentials: false }
+      - run: bin/scan
+
+  package:
+    name: Package
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
+        with: { php-version: '8.3', coverage: none }
+      - name: Translations are built
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq gettext
+          msgfmt --check --output-file=/tmp/de.mo locale/de/de.po
+          msgunfmt /tmp/de.mo > /tmp/new.po
+          msgunfmt locale/de/de.mo > /tmp/old.po
+          diff /tmp/old.po /tmp/new.po
+      - run: bin/build-release
+      - name: Content of the zip file
+        run: |
+          unzip -Z1 build/*.zip > /tmp/files
+          grep -qx config.xml /tmp/files
+          grep -qx vendor/autoload.php /tmp/files
+          grep -q '^vendor/firebase/php-jwt/' /tmp/files
+          ! grep -E '^(tests|bin|build|\.github)/|phpunit|phpstan' /tmp/files
+
+  ci-result:
+    name: ci-result
+    if: always()
+    needs: [code, integration, security, package]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - run: test "$RESULTS" = 'success,success,success,success'
+        env: { RESULTS: "${{ join(needs.*.result, ',') }}" }

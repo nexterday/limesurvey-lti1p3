@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.mo binary
+*.png binary
+/.github export-ignore
+/tests export-ignore
+/bin export-ignore

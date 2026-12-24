@@ -1,0 +1,19 @@
+#!/bin/sh
+# Build the zip file for LimeSurvey in build/. Needs Composer (or Docker) and zip.
+set -e
+cd "$(dirname "$0")/.."
+version="$(sed -n 's:.*<version>\([0-9][0-9A-Za-z.-]*\.[0-9A-Za-z.-]*\)</version>.*:\1:p' config.xml | head -n 1)"
+target="build/Lti1p3Tool"
+rm -rf build/Lti1p3Tool "build/Lti1p3Tool-$version.zip"
+mkdir -p "$target"
+cp -R Lti1p3Tool.php config.xml composer.json composer.lock src views locale LICENSE README.md CHANGELOG.md "$target/"
+if command -v composer >/dev/null 2>&1; then
+    composer install --working-dir="$target" --no-dev --no-interaction --quiet --optimize-autoloader --ignore-platform-reqs
+else
+    docker run --rm -v "$PWD/$target:/app" -w /app composer:2 install --no-dev --no-interaction --quiet --optimize-autoloader --ignore-platform-reqs
+fi
+rm -rf "$target/vendor/bin"
+find "$target" -name '.DS_Store' -type f -delete
+# The files must be at the top level of the archive, otherwise LimeSurvey does not find the plugin.
+(cd "$target" && zip -qrX "../Lti1p3Tool-$version.zip" .)
+echo "build/Lti1p3Tool-$version.zip"

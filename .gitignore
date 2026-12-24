@@ -1,0 +1,8 @@
+/tests/env/certs/
+/build/
+/node_modules/
+/vendor/
+.phpunit.result.cache
+.DS_Store
+.idea/
+.vscode/

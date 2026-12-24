@@ -1,0 +1,50 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*.*.*']
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    uses: ./.github/workflows/ci.yml
+
+  build:
+    needs: test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
+        with: { php-version: '8.3', coverage: none }
+      - name: Build
+        run: |
+          bin/build-release
+          test -f "build/Lti1p3Tool-${TAG#v}.zip"
+          mkdir out && cp build/*.zip out/ && cd out && sha256sum ./*.zip > SHA256SUMS
+          awk -v version="${TAG#v}" '/^## /{found = ($2 == version); next} found' ../CHANGELOG.md > notes.md
+          test -s notes.md
+        env: { TAG: '${{ github.ref_name }}' }
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: release, path: out, if-no-files-found: error, retention-days: 5 }
+
+  # Runs no code of the project, so only this job may publish.
+  publish:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { name: release, path: out }
+      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with: { subject-path: out/*.zip }
+      - name: Publish
+        run: gh release create "$TAG" out/*.zip out/SHA256SUMS --repo "$GITHUB_REPOSITORY" --title "$TAG" --notes-file out/notes.md --verify-tag
+        env: { TAG: '${{ github.ref_name }}', GH_TOKEN: '${{ github.token }}' }

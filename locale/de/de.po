@@ -1,0 +1,538 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: limesurvey-lti1p3\n"
+"PO-Revision-Date: 2026-12-24 12:00+0100\n"
+"Last-Translator: Nexterday\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Name shown on learning platforms"
+msgstr "Name auf den Lernplattformen"
+
+msgid "Allow learning platforms in the internal network"
+msgstr "Lernplattformen im internen Netz erlauben"
+
+msgid "Switch this on only if a platform has an internal address (for example 10.x or 192.168.x). LimeSurvey may then send requests into your internal network. Loopback addresses and cloud metadata services stay blocked."
+msgstr "Nur einschalten, wenn eine Plattform eine interne Adresse hat (zum Beispiel 10.x oder 192.168.x). LimeSurvey darf dann Anfragen in Ihr internes Netz senden. Loopback-Adressen und Metadaten-Dienste von Clouds bleiben gesperrt."
+
+msgid "Back to the course"
+msgstr "Zurück zum Kurs"
+
+msgid "Launch and redirect address"
+msgstr "Start- und Weiterleitungsadresse"
+
+msgid "Login address (OpenID Connect)"
+msgstr "Anmeldeadresse (OpenID Connect)"
+
+msgid "Public key set"
+msgstr "Öffentlicher Schlüsselsatz"
+
+msgid "Deep linking address"
+msgstr "Adresse für Deep Linking"
+
+msgid "This platform no longer exists."
+msgstr "Diese Plattform gibt es nicht mehr."
+
+msgid "The platform was deleted."
+msgstr "Die Plattform wurde gelöscht."
+
+msgid "The registration address was created."
+msgstr "Die Registrierungsadresse wurde erstellt."
+
+msgid "A new key is in use. The old one stays public for seven days."
+msgstr "Ein neuer Schlüssel ist in Gebrauch. Der alte bleibt sieben Tage lang öffentlich."
+
+msgid "Sent: %d, failed: %d"
+msgstr "Gesendet: %d, fehlgeschlagen: %d"
+
+msgid "Unknown action."
+msgstr "Unbekannte Aktion."
+
+msgid "Saved."
+msgstr "Gespeichert."
+
+msgid "Please check these fields. Addresses must start with https://."
+msgstr "Bitte prüfen Sie diese Felder. Adressen müssen mit https:// beginnen."
+
+msgid "A platform with this issuer and client ID already exists."
+msgstr "Eine Plattform mit diesem Aussteller und dieser Client-ID gibt es bereits."
+
+msgid "The public keys of the platform could not be read."
+msgstr "Die öffentlichen Schlüssel der Plattform konnten nicht gelesen werden."
+
+msgid "The platform publishes no usable key yet. Some platforms create their key at the first launch: open an activity once, then test again."
+msgstr "Die Lernplattform veröffentlicht noch keinen verwendbaren Schlüssel. Manche Lernplattformen legen ihn erst beim ersten Start an: Öffnen Sie einmal eine Aktivität und testen Sie dann erneut."
+
+msgid "Surveys can be opened, but results cannot be sent."
+msgstr "Umfragen lassen sich öffnen, aber Ergebnisse können nicht gesendet werden."
+
+msgid "The connection works: keys and access token were received."
+msgstr "Die Verbindung funktioniert: Schlüssel und Zugriffstoken wurden empfangen."
+
+msgid "Opening the survey"
+msgstr "Die Umfrage wird geöffnet"
+
+msgid "You have already completed this survey. Thank you."
+msgstr "Sie haben diese Umfrage bereits abgeschlossen. Vielen Dank."
+
+msgid "New participants: %d"
+msgstr "Neue Teilnehmende: %d"
+
+msgid "The results are being sent."
+msgstr "Die Ergebnisse werden gesendet."
+
+msgid "The learning platform did not answer as expected. Please try again later or ask the administrator of LimeSurvey."
+msgstr "Die Lernplattform hat nicht wie erwartet geantwortet. Bitte versuchen Sie es später erneut oder fragen Sie die LimeSurvey-Administration."
+
+msgid "Choose a survey"
+msgstr "Umfrage auswählen"
+
+msgid "Connect a learning platform"
+msgstr "Lernplattform verbinden"
+
+msgid "Your browser blocked a cookie that is needed to open the survey. Please open the activity in a new window or allow cookies for this page."
+msgstr "Ihr Browser hat ein Cookie blockiert, das zum Öffnen der Umfrage nötig ist. Bitte öffnen Sie die Aktivität in einem neuen Fenster oder erlauben Sie Cookies für diese Seite."
+
+msgid "This page has expired. Please open the survey again from your course."
+msgstr "Diese Seite ist abgelaufen. Bitte öffnen Sie die Umfrage erneut aus Ihrem Kurs."
+
+msgid "This course system is known, but its deployment has not been approved yet. Please ask the administrator of LimeSurvey to approve it."
+msgstr "Diese Lernplattform ist bekannt, aber ihre Bereitstellung wurde noch nicht freigegeben. Bitte wenden Sie sich an die LimeSurvey-Administration."
+
+msgid "This learning platform is not connected with LimeSurvey. Please ask the administrator of LimeSurvey."
+msgstr "Diese Lernplattform ist nicht mit LimeSurvey verbunden. Bitte wenden Sie sich an die LimeSurvey-Administration."
+
+msgid "This survey is not available for your learning platform. Please ask your teacher."
+msgstr "Diese Umfrage ist für Ihre Lernplattform nicht verfügbar. Bitte fragen Sie Ihre Lehrperson."
+
+msgid "This survey is not open at the moment. Please ask your teacher."
+msgstr "Diese Umfrage ist zurzeit nicht geöffnet. Bitte fragen Sie Ihre Lehrperson."
+
+msgid "No survey has been chosen for this activity yet. Please ask your teacher."
+msgstr "Für diese Aktivität wurde noch keine Umfrage ausgewählt. Bitte fragen Sie Ihre Lehrperson."
+
+msgid "The learning platform did not say who you are. Please sign in there and open the survey again."
+msgstr "Die Lernplattform hat nicht mitgeteilt, wer Sie sind. Bitte melden Sie sich dort an und öffnen Sie die Umfrage erneut."
+
+msgid "You see this course as a mentor. Only learners can answer the survey."
+msgstr "Sie sehen diesen Kurs als Mentorin oder Mentor. Nur Lernende können an der Umfrage teilnehmen."
+
+msgid "You do not have permission to see this page."
+msgstr "Sie haben keine Berechtigung, diese Seite zu sehen."
+
+msgid "The learning platform does not accept links to surveys at this place."
+msgstr "Die Lernplattform nimmt an dieser Stelle keine Links zu Umfragen an."
+
+msgid "This registration address has been used or has expired. Please create a new one in LimeSurvey."
+msgstr "Diese Registrierungsadresse wurde bereits verwendet oder ist abgelaufen. Bitte erstellen Sie in LimeSurvey eine neue."
+
+msgid "The learning platform could not be connected. The administrator of LimeSurvey can find details on the page LTI 1.3."
+msgstr "Die Lernplattform konnte nicht verbunden werden. Die LimeSurvey-Administration findet Einzelheiten auf der Seite LTI 1.3."
+
+msgid "LimeSurvey could not reach the learning platform. Please try again later."
+msgstr "LimeSurvey konnte die Lernplattform nicht erreichen. Bitte versuchen Sie es später erneut."
+
+msgid "This page does not exist."
+msgstr "Diese Seite gibt es nicht."
+
+msgid "The survey could not be opened. Please try again from your course."
+msgstr "Die Umfrage konnte nicht geöffnet werden. Bitte versuchen Sie es erneut aus Ihrem Kurs."
+
+msgid "The survey cannot be opened"
+msgstr "Die Umfrage kann nicht geöffnet werden"
+
+msgid "Survey"
+msgstr "Umfrage"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "No"
+msgstr "Nein"
+
+msgid "Open this survey from learning platforms (LTI 1.3)"
+msgstr "Diese Umfrage aus Lernplattformen öffnen (LTI 1.3)"
+
+msgid "This creates a participant list. From then on only people with an access code can take part, not everybody with the address of the survey."
+msgstr "Damit wird eine Teilnehmerliste erstellt. Ab dann können nur Personen mit Zugangscode teilnehmen, nicht mehr alle mit der Adresse der Umfrage."
+
+msgid "Ready."
+msgstr "Bereit."
+
+msgid "Not ready yet: the survey must be active and needs a participant list."
+msgstr "Noch nicht bereit: Die Umfrage muss aktiv sein und braucht eine Teilnehmerliste."
+
+msgid "Address for a manual link:"
+msgstr "Adresse für einen manuellen Link:"
+
+msgid "Anonymous survey"
+msgstr "Anonyme Umfrage"
+
+msgid "Answers are stored without a link to the person. The platform learns only that somebody has taken part. In small groups, answers can still point to a person through their content or the time."
+msgstr "Antworten werden ohne Verbindung zur Person gespeichert. Die Plattform erfährt nur, dass jemand teilgenommen hat. In kleinen Gruppen können Inhalt oder Zeitpunkt der Antworten trotzdem auf eine Person hinweisen."
+
+msgid "Switch off the date stamp and the IP address in the survey settings."
+msgstr "Schalten Sie Datumsstempel und IP-Adresse in den Umfrageeinstellungen aus."
+
+msgid "Allowed learning platforms"
+msgstr "Erlaubte Lernplattformen"
+
+msgid "No selection means all connected platforms."
+msgstr "Ohne Auswahl sind alle verbundenen Plattformen erlaubt."
+
+msgid "Teachers can find this survey in the list on their platform"
+msgstr "Lehrpersonen finden diese Umfrage in der Liste auf ihrer Plattform"
+
+msgid "The title and description are then visible to teachers of the allowed platforms."
+msgstr "Titel und Beschreibung sind dann für Lehrpersonen der erlaubten Plattformen sichtbar."
+
+msgid "Result sent to the platform"
+msgstr "Ergebnis an die Plattform"
+
+msgid "Full points for taking part"
+msgstr "Volle Punktzahl für die Teilnahme"
+
+msgid "Points from the survey (not for anonymous surveys)"
+msgstr "Punkte aus der Umfrage (nicht bei anonymen Umfragen)"
+
+msgid "Nothing"
+msgstr "Nichts"
+
+msgid "Expression for the points"
+msgstr "Ausdruck für die Punkte"
+
+msgid "For example {ASSESSMENT_CURRENT_TOTAL} or {sum(Q1.value, Q2.value)}."
+msgstr "Zum Beispiel {ASSESSMENT_CURRENT_TOTAL} oder {sum(Q1.value, Q2.value)}."
+
+msgid "Highest possible points"
+msgstr "Höchstmögliche Punktzahl"
+
+msgid "A person can take part"
+msgstr "Eine Person kann teilnehmen"
+
+msgid "once in every activity that uses this survey"
+msgstr "einmal in jeder Aktivität, die diese Umfrage verwendet"
+
+msgid "once on the whole platform"
+msgstr "einmal auf der ganzen Plattform"
+
+msgid "Allow taking part again after completion"
+msgstr "Erneute Teilnahme nach dem Abschluss erlauben"
+
+msgid "Anonymous surveys: send results only after this number of people have finished"
+msgstr "Anonyme Umfragen: Ergebnisse erst senden, wenn so viele Personen fertig sind"
+
+msgid "Store name and email address from the platform in the participant list"
+msgstr "Name und E-Mail-Adresse von der Plattform in der Teilnehmerliste speichern"
+
+msgid "Needed for invitations and reminders from LimeSurvey. Never done for anonymous surveys."
+msgstr "Nötig für Einladungen und Erinnerungen aus LimeSurvey. Geschieht nie bei anonymen Umfragen."
+
+msgid "Store more details in participant attributes"
+msgstr "Weitere Angaben in Teilnehmerattributen speichern"
+
+msgid "One per line, for example attribute_1=course_title. Never done for anonymous surveys. Possible values:"
+msgstr "Eine Angabe pro Zeile, zum Beispiel attribute_1=course_title. Geschieht nie bei anonymen Umfragen. Mögliche Werte:"
+
+msgid "Show the answers of a person in the grade book of the platform"
+msgstr "Antworten einer Person im Bewertungsbuch der Plattform anzeigen"
+
+msgid "Teachers of the course and the person can then read the answers. Never done for anonymous surveys."
+msgstr "Lehrpersonen des Kurses und die Person selbst können die Antworten dann lesen. Geschieht nie bei anonymen Umfragen."
+
+msgid "Move from LTI 1.1: old consumer key"
+msgstr "Umstieg von LTI 1.1: alter Anwenderschlüssel (Consumer Key)"
+
+msgid "Only needed if people have already taken part through an LTI 1.1 plugin and should keep their entry."
+msgstr "Nur nötig, wenn Personen bereits über ein LTI-1.1-Plugin teilgenommen haben und ihren Eintrag behalten sollen."
+
+msgid "Move from LTI 1.1: old shared secret"
+msgstr "Umstieg von LTI 1.1: altes gemeinsames Geheimnis (Shared Secret)"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Issuer (platform ID)"
+msgstr "Aussteller (Plattform-ID)"
+
+msgid "Client ID"
+msgstr "Client-ID"
+
+msgid "Authentication request address"
+msgstr "Adresse für Authentifizierungsanfragen"
+
+msgid "Access token address"
+msgstr "Adresse für Zugriffstoken"
+
+msgid "Public key set address"
+msgstr "Adresse des öffentlichen Schlüsselsatzes"
+
+msgid "Audience for access tokens (optional)"
+msgstr "Zielgruppe (Audience) für Zugriffstoken (optional)"
+
+msgid "Registration address"
+msgstr "Registrierungsadresse"
+
+msgid "Copy this address into the automatic registration of your learning platform. It works once and for 24 hours. Treat it like a password."
+msgstr "Kopieren Sie diese Adresse in die automatische Registrierung Ihrer Lernplattform. Sie gilt einmal und 24 Stunden lang. Behandeln Sie sie wie ein Passwort."
+
+msgid "Add platform"
+msgstr "Plattform hinzufügen"
+
+msgid "Deployment IDs, one per line"
+msgstr "Bereitstellungs-IDs (Deployment IDs), eine pro Zeile"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "Back"
+msgstr "Zurück"
+
+msgid "Test connection"
+msgstr "Verbindung testen"
+
+msgid "Deployments"
+msgstr "Bereitstellungen"
+
+msgid "A deployment is one place on the platform where the tool was installed. Only approved deployments can open surveys."
+msgstr "Eine Bereitstellung ist ein Ort auf der Plattform, an dem das Tool eingerichtet wurde. Nur freigegebene Bereitstellungen können Umfragen öffnen."
+
+msgid "Deployment ID"
+msgstr "Bereitstellungs-ID (Deployment ID)"
+
+msgid "State"
+msgstr "Status"
+
+msgid "Action"
+msgstr "Aktion"
+
+msgid "Approved"
+msgstr "Freigegeben"
+
+msgid "Waiting for approval"
+msgstr "Wartet auf Freigabe"
+
+msgid "Block"
+msgstr "Sperren"
+
+msgid "Approve"
+msgstr "Freigeben"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "Add"
+msgstr "Hinzufügen"
+
+msgid "Delete platform"
+msgstr "Plattform löschen"
+
+msgid "Surveys can no longer be opened from this platform and waiting results are lost. Participants and answers in LimeSurvey stay."
+msgstr "Umfragen lassen sich von dieser Plattform nicht mehr öffnen, und wartende Ergebnisse gehen verloren. Teilnehmende und Antworten in LimeSurvey bleiben erhalten."
+
+msgid "I understand"
+msgstr "Ich habe das verstanden"
+
+msgid "Create registration address"
+msgstr "Registrierungsadresse erstellen"
+
+msgid "waiting for approval"
+msgstr "warten auf Freigabe"
+
+msgid "Switched off"
+msgstr "Ausgeschaltet"
+
+msgid "No platform is connected yet."
+msgstr "Es ist noch keine Plattform verbunden."
+
+msgid "Addresses for the learning platform"
+msgstr "Adressen für die Lernplattform"
+
+msgid "LTI 1.3 needs https. Set the public address of LimeSurvey (publicurl) to an https address."
+msgstr "LTI 1.3 braucht https. Setzen Sie die öffentliche Adresse von LimeSurvey (publicurl) auf eine https-Adresse."
+
+msgid "Results"
+msgstr "Ergebnisse"
+
+msgid "Waiting"
+msgstr "Wartend"
+
+msgid "Held back for anonymity"
+msgstr "Zum Schutz der Anonymität zurückgehalten"
+
+msgid "Not accepted"
+msgstr "Nicht angenommen"
+
+msgid "Send waiting results now"
+msgstr "Wartende Ergebnisse jetzt senden"
+
+msgid "Signing key"
+msgstr "Signaturschlüssel"
+
+msgid "A replaced key stays public for seven days, so that platforms can change over. If the key may have become known to others, withdraw it at once instead. Launches can then fail for a short time."
+msgstr "Ein ersetzter Schlüssel bleibt sieben Tage lang öffentlich, damit Plattformen umstellen können. Könnte der Schlüssel anderen bekannt geworden sein, ziehen Sie ihn stattdessen sofort zurück. Starts können dann kurze Zeit fehlschlagen."
+
+msgid "Replace and withdraw key at once"
+msgstr "Schlüssel ersetzen und sofort zurückziehen"
+
+msgid "A new key is in use and the old one was withdrawn. Platforms may accept the old key until they read the key set again."
+msgstr "Ein neuer Schlüssel ist in Gebrauch, der alte wurde zurückgezogen. Plattformen akzeptieren den alten Schlüssel möglicherweise, bis sie die Schlüssel neu lesen."
+
+msgid "Last error of results"
+msgstr "Letzter Fehler bei Ergebnissen"
+
+msgid "Recent problems"
+msgstr "Letzte Probleme"
+
+msgid "No problems were recorded in the last 14 days."
+msgstr "In den letzten 14 Tagen wurden keine Probleme aufgezeichnet."
+
+msgid "Refused requests and failed results of the last 14 days. Requests can also come from strangers."
+msgstr "Abgelehnte Anfragen und fehlgeschlagene Ergebnisse der letzten 14 Tage. Anfragen können auch von Fremden stammen."
+
+msgid "Last time"
+msgstr "Zuletzt"
+
+msgid "Amount"
+msgstr "Anzahl"
+
+msgid "Problem"
+msgstr "Problem"
+
+msgid "Empty list"
+msgstr "Liste leeren"
+
+msgid "Some LTI settings were not changed. They need the permission to read responses or to update participants."
+msgstr "Einige LTI-Einstellungen wurden nicht geändert. Dafür ist das Recht nötig, Antworten zu lesen oder Teilnehmende zu bearbeiten."
+
+msgid "Replace key"
+msgstr "Schlüssel ersetzen"
+
+msgid "Code for support:"
+msgstr "Code für den Support:"
+
+msgid "No survey is available. A survey appears here after its owner has activated it and opened it for learning platforms in its plugin settings."
+msgstr "Es ist keine Umfrage verfügbar. Eine Umfrage erscheint hier, sobald sie aktiviert und in ihren Plugin-Einstellungen für Lernplattformen geöffnet wurde."
+
+msgid "anonymous"
+msgstr "anonym"
+
+msgid "Add to the course"
+msgstr "Zum Kurs hinzufügen"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "This platform wants to open surveys of this LimeSurvey installation. Continue only if you recognise both addresses."
+msgstr "Diese Plattform möchte Umfragen dieser LimeSurvey-Installation öffnen. Fahren Sie nur fort, wenn Sie beide Adressen kennen."
+
+msgid "Platform"
+msgstr "Plattform"
+
+msgid "Server"
+msgstr "Server"
+
+msgid "Connect"
+msgstr "Verbinden"
+
+msgid "The platform is connected."
+msgstr "Die Plattform ist verbunden."
+
+msgid "The platform did not send a deployment ID. After the first launch, approve the deployment in LimeSurvey on the page LTI 1.3."
+msgstr "Die Plattform hat keine Bereitstellungs-ID gesendet. Geben Sie die Bereitstellung nach dem ersten Start in LimeSurvey auf der Seite LTI 1.3 frei."
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "Continue"
+msgstr "Weiter"
+
+msgid "This person has completed the survey."
+msgstr "Diese Person hat die Umfrage abgeschlossen."
+
+msgid "This person has not completed the survey."
+msgstr "Diese Person hat die Umfrage nicht abgeschlossen."
+
+msgid "This survey is anonymous. Answers are stored without a link to the person."
+msgstr "Diese Umfrage ist anonym. Antworten werden ohne Verbindung zur Person gespeichert."
+
+msgid "The owner of the survey has not opened the answers for the learning platform."
+msgstr "Die Antworten wurden für die Lernplattform nicht freigegeben."
+
+msgid "Answers"
+msgstr "Antworten"
+
+msgid "This survey is anonymous: your answers are stored without a link to you. Your course only learns that you have taken part."
+msgstr "Diese Umfrage ist anonym: Ihre Antworten werden ohne Verbindung zu Ihnen gespeichert. Ihr Kurs erfährt nur, dass Sie teilgenommen haben."
+
+msgid "The survey opens in a new window."
+msgstr "Die Umfrage öffnet sich in einem neuen Fenster."
+
+msgid "Open survey"
+msgstr "Umfrage öffnen"
+
+msgid "One moment please."
+msgstr "Einen Moment bitte."
+
+msgid "Learners cannot open this survey yet. Its owner has to activate it in LimeSurvey and create a participant list."
+msgstr "Lernende können diese Umfrage noch nicht öffnen. Sie muss zuerst in LimeSurvey aktiviert werden und eine Teilnehmerliste erhalten."
+
+msgid "This page is only visible to teachers. Learners go directly to the survey."
+msgstr "Diese Seite sehen nur Lehrpersonen. Lernende gelangen direkt zur Umfrage."
+
+msgid "Participants"
+msgstr "Teilnehmende"
+
+msgid "Completed"
+msgstr "Abgeschlossen"
+
+msgid "Results in the grade book"
+msgstr "Ergebnisse im Bewertungsbuch"
+
+msgid "Results waiting"
+msgstr "Wartende Ergebnisse"
+
+msgid "Results not accepted by the platform"
+msgstr "Von der Plattform nicht angenommene Ergebnisse"
+
+msgid "Results are sent in groups of at least %d people, or when the survey closes."
+msgstr "Ergebnisse werden in Gruppen von mindestens %d Personen gesendet oder wenn die Umfrage endet."
+
+msgid "This activity does not accept results. Switch on grading for the activity if you want to see who has completed the survey."
+msgstr "Diese Aktivität nimmt keine Ergebnisse an. Schalten Sie die Bewertung der Aktivität ein, wenn Sie sehen möchten, wer die Umfrage abgeschlossen hat."
+
+msgid "Take part myself"
+msgstr "Selbst teilnehmen"
+
+msgid "Load participants from the course"
+msgstr "Teilnehmende aus dem Kurs laden"
+
+msgid "Send results again"
+msgstr "Ergebnisse erneut senden"
+
+msgid "fewer than %d"
+msgstr "weniger als %d"
+
+msgid "at least %d"
+msgstr "mindestens %d"
+
+msgid "The platform uses a different address than its settings page. For safety it stays switched off until an administrator of LimeSurvey checks it on the page LTI 1.3 and switches it on."
+msgstr "Die Plattform verwendet eine andere Adresse als ihre Einstellungsseite. Zur Sicherheit bleibt sie ausgeschaltet, bis eine Administratorin oder ein Administrator von LimeSurvey sie auf der Seite LTI 1.3 prüft und einschaltet."
+
+msgid "Deleted platform %d"
+msgstr "Gelöschte Plattform %d"
+
+msgid "A secret is stored. Leave this empty to keep it. To delete it, empty the consumer key."
+msgstr "Ein Geheimnis ist gespeichert. Leer lassen, um es zu behalten. Zum Löschen den Consumer Key leeren."
+
+msgid "The secret is stored encrypted and never shown again."
+msgstr "Das Geheimnis wird verschlüsselt gespeichert und nie wieder angezeigt."
+
+msgid "Between 1 and 50. With 1, the time in the grade book can show who gave which answers. When the survey closes, the remaining results are sent, even if fewer people took part."
+msgstr "Zwischen 1 und 50. Bei 1 kann die Zeit im Bewertungsbuch zeigen, wer welche Antworten gegeben hat. Wenn die Umfrage endet, werden die übrigen Ergebnisse gesendet, auch wenn weniger Personen teilgenommen haben."

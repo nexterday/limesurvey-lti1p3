@@ -1,0 +1,5 @@
+#!/bin/sh
+# Compile locale/*/*.po to .mo files. Needs msgfmt (gettext).
+set -e
+cd "$(dirname "$0")/.."
+for file in locale/*/*.po; do msgfmt --check --no-hash -o "${file%.po}.mo" "$file"; done

@@ -1,0 +1,45 @@
+# Development and test environment. Never use these passwords anywhere else.
+name: lslti
+x-limesurvey: &limesurvey
+  restart: "no"
+  volumes:
+    - ../../:/plugin:ro
+    - ../../:/var/www/html/plugins/Lti1p3Tool:ro
+    - ./certs/ca.pem:/certs/ca.pem:ro
+    - ./php.ini:/usr/local/etc/php/conf.d/zz-test.ini:ro
+  mem_limit: 768m
+services:
+  mariadb:
+    image: mariadb:11.4
+    environment: { MARIADB_ROOT_PASSWORD: test, MARIADB_DATABASE: ls, MARIADB_USER: ls, MARIADB_PASSWORD: test }
+    mem_limit: 768m
+    healthcheck: { test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"], interval: 3s, retries: 40 }
+  postgres:
+    image: postgres:17-alpine
+    environment: { POSTGRES_DB: ls, POSTGRES_USER: ls, POSTGRES_PASSWORD: test }
+    mem_limit: 512m
+    healthcheck: { test: ["CMD", "pg_isready", "-U", "ls"], interval: 3s, retries: 40 }
+  ls7:
+    <<: *limesurvey
+    image: martialblog/limesurvey:7-apache
+    depends_on: { mariadb: { condition: service_healthy } }
+    environment: { DB_TYPE: mysql, DB_HOST: mariadb, DB_NAME: ls, DB_USERNAME: ls, DB_PASSWORD: test, ADMIN_USER: admin, ADMIN_PASSWORD: test-admin-pw, PUBLIC_URL: "https://survey7.test" }
+    ports: ["127.0.0.1:8107:8080"]
+  ls6:
+    <<: *limesurvey
+    image: martialblog/limesurvey:6-apache
+    depends_on: { postgres: { condition: service_healthy } }
+    environment: { DB_TYPE: pgsql, DB_HOST: postgres, DB_PORT: "5432", DB_NAME: ls, DB_USERNAME: ls, DB_PASSWORD: test, ADMIN_USER: admin, ADMIN_PASSWORD: test-admin-pw, PUBLIC_URL: "https://survey6.test" }
+    ports: ["127.0.0.1:8106:8080"]
+  proxy:
+    image: caddy:2-alpine
+    volumes: [ "./Caddyfile:/etc/caddy/Caddyfile:ro", "./certs:/certs:ro" ]
+    networks: { default: { aliases: [ survey7.test, survey6.test, platform.test, moodle45.test, moodle53.test, ilias.test, olat.test ] } }
+    mem_limit: 128m
+  platform:
+    image: php:8.3-cli-alpine
+    command: php -S 0.0.0.0:8080 /tests/platform/index.php
+    environment: { PHP_CLI_SERVER_WORKERS: "4" }
+    volumes: [ "..:/tests:ro", "../../vendor:/vendor:ro" ]
+    tmpfs: [ /state ]
+    mem_limit: 128m

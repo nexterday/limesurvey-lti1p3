@@ -1,0 +1,25 @@
+name: Platform report
+description: You tried the plugin with a learning platform, with or without success
+labels: [platform]
+body:
+  - type: input
+    id: platform
+    attributes: { label: Platform and version, placeholder: "For example Canvas, December 2026" }
+    validations: { required: true }
+  - type: input
+    id: limesurvey
+    attributes: { label: Versions of LimeSurvey and of the plugin }
+    validations: { required: true }
+  - type: checkboxes
+    id: works
+    attributes:
+      label: What worked
+      options:
+        - label: Connection
+        - label: Learner opens and completes a survey
+        - label: Result arrives in the grade book
+        - label: Survey list
+        - label: Participants from the course
+  - type: textarea
+    id: notes
+    attributes: { label: Notes, description: Settings that others need to know. Please remove names, keys and addresses. }

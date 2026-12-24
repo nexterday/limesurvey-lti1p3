@@ -1,0 +1,4 @@
+#!/bin/sh
+# Run a command in a test LimeSurvey container: bin/ls-exec ls7 php -v
+cd "$(dirname "$0")/.." || exit 1
+exec docker compose -f tests/env/compose.yaml exec -T "$@"

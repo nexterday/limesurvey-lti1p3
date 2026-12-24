@@ -1,0 +1,8 @@
+parameters:
+    level: 8
+    phpVersion: 80100
+    paths: [src, Lti1p3Tool.php]
+    scanFiles: [tests/phpstan-stubs.php]
+    ignoreErrors:
+        - identifier: missingType.return
+          path: Lti1p3Tool.php
