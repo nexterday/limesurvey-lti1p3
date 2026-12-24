@@ -8,6 +8,10 @@
  * This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public
  * License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later
  * version. It is distributed WITHOUT ANY WARRANTY. See the file LICENSE for details.
+ *
+ * @author    Nexterday <https://github.com/nexterday>
+ * @copyright 2026 Nexterday
+ * @license   GPL-3.0-or-later
  */
 
 use LimeSurvey\Menu\Menu;

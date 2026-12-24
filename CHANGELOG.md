@@ -2,6 +2,10 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
+## 1.0.1 - 2026-12-24
+
+- Author, copyright and licence are stated in every source file and in the README. No change in behaviour
+
 ## 1.0.0 - 2026-12-24
 
 First release.
