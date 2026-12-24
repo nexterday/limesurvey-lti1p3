@@ -1,6 +1,14 @@
 <?php
 
 /**
+ * This file is part of the LTI 1.3 tool for LimeSurvey.
+ *
+ * @author    Nexterday <https://github.com/nexterday>
+ * @copyright 2026 Nexterday
+ * @license   GPL-3.0-or-later, see the file LICENSE
+ */
+
+/**
  * Prepares a test LimeSurvey: remote control on, plugin active, two surveys (one anonymous). Safe to run again.
  */
 
