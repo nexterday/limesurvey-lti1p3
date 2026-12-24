@@ -73,7 +73,8 @@ final class ServicesTest extends IntegrationTestCase
         $this->complete($browser, $this->platform->launch($browser, $survey, 'u1'));
         $row = $this->ls->rows('SELECT * FROM lime_lti1p3_outbox WHERE survey_id = ?', [$survey])[0];
         self::assertSame([1, 0], [(int) $row['attempts'], (int) $row['failed']]);
-        self::assertStringNotContainsString('u1', (string) $row['payload']);
+        // Quotation marks never appear in encrypted text, short names can appear by chance.
+        self::assertStringNotContainsString('"', (string) $row['payload'], 'The result must be stored encrypted');
         $this->platform->configure(['down' => false]);
         $this->ls->execute('UPDATE lime_lti1p3_outbox SET next_attempt_at = 0');
         $before = count($this->platform->received('/scores'));
