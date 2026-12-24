@@ -1,4 +1,5 @@
 #!/bin/sh
+# Copyright (C) 2026 Nexterday. Licence: GPL-3.0-or-later.
 # Run a command in a test LimeSurvey container: bin/ls-exec ls7 php -v
 cd "$(dirname "$0")/.." || exit 1
 exec docker compose -f tests/env/compose.yaml exec -T "$@"

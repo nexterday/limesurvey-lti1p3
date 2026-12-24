@@ -68,7 +68,9 @@ Other platforms with LTI 1.3, for example Canvas, Blackboard, Brightspace, Sakai
 
 Please report security problems [privately](SECURITY.md).
 
-## Licence
+## Author and licence
+
+Copyright (C) 2026 [Nexterday](https://github.com/nexterday), author and maintainer.
 
 GNU General Public License, version 3 or later. See [LICENSE](LICENSE). The plugin comes without any warranty.
 

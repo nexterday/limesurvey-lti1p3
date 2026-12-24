@@ -8,7 +8,7 @@
         <author>Nexterday</author>
         <authorUrl>https://github.com/nexterday/limesurvey-lti1p3</authorUrl>
         <supportUrl>https://github.com/nexterday/limesurvey-lti1p3/issues</supportUrl>
-        <version>1.0.0</version>
+        <version>1.0.1</version>
         <license>GNU General Public License version 3 or later</license>
         <description><![CDATA[Opens surveys from learning platforms with LTI 1.3 and LTI Advantage.]]></description>
     </metadata>
