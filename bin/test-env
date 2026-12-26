@@ -12,7 +12,16 @@ if [ ! -f certs/server.pem ]; then
     chmod 644 certs/*
 fi
 case "$1" in
-    up) docker compose up -d --wait mariadb postgres && docker compose up -d ;;
+    up)
+        docker compose up -d --wait mariadb postgres && docker compose up -d
+        # The first start of LimeSurvey fills its database, which takes up to a minute.
+        for port in 8107 8106; do
+            tries=0
+            until curl -fsS -o /dev/null "http://127.0.0.1:$port/index.php/admin/authentication/sa/login" 2>/dev/null; do
+                tries=$((tries + 1)); [ "$tries" -le 60 ] || { echo "LimeSurvey does not answer on port $port"; exit 1; }
+                sleep 2
+            done
+        done ;;
     down) docker compose down -v ;;
     *) echo "Usage: bin/test-env up|down"; exit 1 ;;
 esac

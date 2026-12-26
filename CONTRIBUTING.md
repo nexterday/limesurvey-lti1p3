@@ -28,7 +28,7 @@ bin/test integration ls6
 bin/test integration ls7 --filter testDeepLinking
 ```
 
-All of them must pass on both versions. Tests must fail without your change.
+All of them must pass on both versions. Tests must fail without your change. The [test plan](docs/TEST_PLAN.md) lists what to try by hand.
 
 ## Layout
 

@@ -64,6 +64,17 @@ Other platforms with LTI 1.3, for example Canvas, Blackboard, Brightspace, Sakai
 - Learners need an account on the platform. Platforms that hide who the learner is cannot be used.
 - Parts of the standard that do not fit surveys, such as proctoring, are not included. See the [full list](docs/standards.md).
 
+## Quality
+
+| What | How much (version 1.0.2) |
+| :--- | :--- |
+| Unit tests | 57 tests with 556 checks |
+| Integration tests | 74 tests with 495 checks, each on LimeSurvey 7 with MariaDB and LimeSurvey 6 with PostgreSQL |
+| Trial on a real platform | version 1.0.1 with Moodle 5.3: 20 learners, two surveys, all 40 results in the grade book |
+| Outage | a result submitted while Moodle did not answer was kept and sent again |
+
+Not tested: MySQL, platforms other than the three above, and use by hundreds of learners at the same time. These numbers do not replace a trial on your own servers. The [test plan](docs/TEST_PLAN.md) says how to repeat the tests.
+
 ## Security
 
 Please report security problems [privately](SECURITY.md).

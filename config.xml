@@ -4,11 +4,11 @@
         <name>Lti1p3Tool</name>
         <type>plugin</type>
         <creationDate>2026-12-24</creationDate>
-        <lastUpdate>2026-12-24</lastUpdate>
+        <lastUpdate>2026-12-26</lastUpdate>
         <author>Nexterday</author>
         <authorUrl>https://github.com/nexterday/limesurvey-lti1p3</authorUrl>
         <supportUrl>https://github.com/nexterday/limesurvey-lti1p3/issues</supportUrl>
-        <version>1.0.1</version>
+        <version>1.0.2</version>
         <license>GNU General Public License version 3 or later</license>
         <description><![CDATA[Opens surveys from learning platforms with LTI 1.3 and LTI Advantage.]]></description>
     </metadata>

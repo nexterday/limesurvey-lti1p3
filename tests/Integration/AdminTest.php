@@ -71,6 +71,18 @@ final class AdminTest extends IntegrationTestCase
         self::assertSame([], $this->ls->rows('SELECT id FROM lime_lti1p3_platforms WHERE id = ?', [$id]));
     }
 
+    public function testWaitingResultsAreSentAtOnce(): void
+    {
+        $survey = $this->survey();
+        $this->platform->configure(['down' => true]);
+        $browser = new Browser();
+        $this->complete($browser, $this->platform->launch($browser, $survey, 'u1'));
+        self::assertGreaterThan(time(), (int) $this->ls->rows('SELECT next_attempt_at FROM lime_lti1p3_outbox WHERE survey_id = ?', [$survey])[0]['next_attempt_at']);
+        $this->platform->configure(['down' => false]);
+        self::assertStringContainsString('Sent: 1, failed: 0', $this->change($this->ls->admin(), ['action' => 'send'])->text());
+        self::assertSame([], $this->ls->rows('SELECT id FROM lime_lti1p3_outbox WHERE survey_id = ?', [$survey]));
+    }
+
     public function testFirstLaunchWorksAfterTestWithoutKeys(): void
     {
         $this->platform->configure(['jwks' => []]);
