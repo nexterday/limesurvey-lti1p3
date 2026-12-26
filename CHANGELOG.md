@@ -2,6 +2,12 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
+## 1.0.2 - 2026-12-26
+
+- **Send waiting results now** sends every waiting result at once. After an outage it left out those whose next attempt was planned for later, and said "Sent: 0"
+- The test environment waits until both LimeSurvey installations answer
+- Test plan
+
 ## 1.0.1 - 2026-12-24
 
 - Author, copyright and licence are stated in every source file and in the README. No change in behaviour

@@ -108,6 +108,7 @@ final class AdminController
                 $this->services->problems()->clear();
                 break;
             case 'send':
+                $this->services->outbox()->retryWaiting();
                 $result = $this->services->outbox()->process(100, 25);
                 return self::result($result['failed'] > 0 ? 'error' : 'success', sprintf($t('Sent: %d, failed: %d'), $result['sent'], $result['failed']), $here);
             default:

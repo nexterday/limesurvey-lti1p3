@@ -110,6 +110,14 @@ final class Outbox
         );
     }
 
+    /**
+     * Makes everything due that waits for its next attempt after an outage.
+     */
+    public function retryWaiting(): void
+    {
+        $this->db->createCommand()->update(Schema::table('outbox'), ['attempts' => 0, 'next_attempt_at' => 0], 'held = 0 AND failed = 0 AND attempts > 0');
+    }
+
     private static function ofLink(): string
     {
         return 'participant_id IN (SELECT id FROM ' . Schema::table('participants') . ' WHERE link_hash = :link)';
