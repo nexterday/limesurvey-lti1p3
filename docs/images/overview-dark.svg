@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 254" role="img" aria-labelledby="t">
+<title id="t">Two ways to use a survey in a course. With only a link to the survey, the grade book does not know whether Ada, Ben and Cem took part. With this plugin, learners open the survey with one click, and the grade book shows that Ada and Cem took part.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<rect x="2" y="16" width="436" height="232" fill="none" stroke="#6e7681" stroke-width="1.6"/>
+<rect x="16" y="4" width="222" height="24" fill="#0d1117"/>
+<text x="24" y="22" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">a link to the survey</text>
+<text x="96" y="66" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle" xml:space="preserve">grade book</text>
+<rect x="46" y="76" width="100" height="106" rx="4" fill="none" stroke="#6e7681" stroke-width="2.4"/>
+<text x="56" y="102.0" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Ada</text>
+<text x="125" y="102.0" font-size="15" font-weight="700" fill="#ff9b8f" text-anchor="middle" xml:space="preserve">?</text>
+<text x="56" y="134.0" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Ben</text>
+<text x="125" y="134.0" font-size="15" font-weight="700" fill="#ff9b8f" text-anchor="middle" xml:space="preserve">?</text>
+<path d="M52 113.0h88" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-dasharray="2 5"/>
+<text x="56" y="166.0" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Cem</text>
+<text x="125" y="166.0" font-size="15" font-weight="700" fill="#ff9b8f" text-anchor="middle" xml:space="preserve">?</text>
+<path d="M52 145.0h88" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-dasharray="2 5"/>
+<path d="M166 128H264" fill="none" stroke="#6e7681" stroke-width="3" stroke-dasharray="5 6"/>
+<text x="336" y="66" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle" xml:space="preserve">LimeSurvey</text>
+<rect x="286" y="76" width="100" height="106" rx="4" fill="none" stroke="#6e7681" stroke-width="2.4"/>
+<path d="M298 92h62" fill="none" stroke="#6e7681" stroke-width="3"/>
+<circle cx="306" cy="106" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="326" cy="106" r="5.5" fill="#5eead4" stroke="#5eead4" stroke-width="2"/>
+<circle cx="346" cy="106" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="366" cy="106" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<path d="M298 123h48" fill="none" stroke="#6e7681" stroke-width="3"/>
+<circle cx="306" cy="137" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="326" cy="137" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="346" cy="137" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="366" cy="137" r="5.5" fill="#5eead4" stroke="#5eead4" stroke-width="2"/>
+<path d="M298 154h70" fill="none" stroke="#6e7681" stroke-width="3"/>
+<circle cx="306" cy="168" r="5.5" fill="#5eead4" stroke="#5eead4" stroke-width="2"/>
+<circle cx="326" cy="168" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="346" cy="168" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="366" cy="168" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<text x="24" y="224" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">The course does not know who took part.</text>
+<rect x="462" y="16" width="436" height="232" fill="none" stroke="#5eead4" stroke-width="1.6"/>
+<rect x="476" y="4" width="181" height="24" fill="#0d1117"/>
+<text x="484" y="22" font-size="17" font-weight="700" fill="#5eead4" text-anchor="start" xml:space="preserve">with this plugin</text>
+<text x="556" y="66" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle" xml:space="preserve">grade book</text>
+<rect x="506" y="76" width="100" height="106" rx="4" fill="none" stroke="#6e7681" stroke-width="2.4"/>
+<text x="516" y="102.0" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">Ada</text>
+<path d="M576 97.0l6 6 12-13" fill="none" stroke="#5eead4" stroke-width="3"/>
+<text x="516" y="134.0" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Ben</text>
+<path d="M576 130.0h18" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M512 113.0h88" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-dasharray="2 5"/>
+<text x="516" y="166.0" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">Cem</text>
+<path d="M576 161.0l6 6 12-13" fill="none" stroke="#5eead4" stroke-width="3"/>
+<path d="M512 145.0h88" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-dasharray="2 5"/>
+<path d="M636 128H724" fill="none" stroke="#5eead4" stroke-width="3"/>
+<path d="M626 128l13-8v16z" fill="#5eead4"/>
+<text x="796" y="66" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle" xml:space="preserve">LimeSurvey</text>
+<rect x="746" y="76" width="100" height="106" rx="4" fill="none" stroke="#6e7681" stroke-width="2.4"/>
+<path d="M758 92h62" fill="none" stroke="#6e7681" stroke-width="3"/>
+<circle cx="766" cy="106" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="786" cy="106" r="5.5" fill="#5eead4" stroke="#5eead4" stroke-width="2"/>
+<circle cx="806" cy="106" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="826" cy="106" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<path d="M758 123h48" fill="none" stroke="#6e7681" stroke-width="3"/>
+<circle cx="766" cy="137" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="786" cy="137" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="806" cy="137" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="826" cy="137" r="5.5" fill="#5eead4" stroke="#5eead4" stroke-width="2"/>
+<path d="M758 154h70" fill="none" stroke="#6e7681" stroke-width="3"/>
+<circle cx="766" cy="168" r="5.5" fill="#5eead4" stroke="#5eead4" stroke-width="2"/>
+<circle cx="786" cy="168" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="806" cy="168" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="826" cy="168" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<text x="484" y="224" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">One click, and the course knows.</text>
+</g>
+</svg>
