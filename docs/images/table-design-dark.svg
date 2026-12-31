@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 336" role="img" aria-labelledby="t">
+<title id="t">Design decisions. The plugin follows the open standard only, so it works without code for one platform; each platform still needs a test. No names are stored by default, because surveys rarely need them; reminders by email must be switched on. Results of anonymous surveys are held back, because a single result could reveal a person; the grade book is updated later. Surveys open in a new window, because browsers restrict pages inside other pages; the survey is not part of the course page.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<rect x="2" y="16" width="896" height="316" fill="none" stroke="#6e7681" stroke-width="1.6"/>
+<rect x="16" y="4" width="78" height="24" fill="#0d1117"/>
+<text x="24" y="22" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">design</text>
+<text x="24" y="62" font-size="17" font-weight="700" fill="#5eead4" text-anchor="start" xml:space="preserve">decision</text>
+<text x="324" y="62" font-size="17" font-weight="700" fill="#5eead4" text-anchor="start" xml:space="preserve">reason</text>
+<text x="614" y="62" font-size="17" font-weight="700" fill="#5eead4" text-anchor="start" xml:space="preserve">cost</text>
+<path d="M24 78H876" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 6"/>
+<text x="24" y="104" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">Follow the open</text>
+<text x="24" y="126" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">standard only</text>
+<text x="324" y="104" font-size="17" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">The plugin works without</text>
+<text x="324" y="126" font-size="17" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">code for one platform</text>
+<text x="614" y="104" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">Each platform still</text>
+<text x="614" y="126" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">needs a test</text>
+<path d="M24 140H876" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 6"/>
+<text x="24" y="166" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">Store no names</text>
+<text x="24" y="188" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">by default</text>
+<text x="324" y="166" font-size="17" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Surveys rarely need them</text>
+<text x="614" y="166" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">Reminders by email must</text>
+<text x="614" y="188" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">be switched on</text>
+<path d="M24 202H876" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 6"/>
+<text x="24" y="228" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">Hold back results of</text>
+<text x="24" y="250" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">anonymous surveys</text>
+<text x="324" y="228" font-size="17" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">A single result could</text>
+<text x="324" y="250" font-size="17" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">reveal a person</text>
+<text x="614" y="228" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">The grade book is</text>
+<text x="614" y="250" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">updated later</text>
+<path d="M24 264H876" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 6"/>
+<text x="24" y="290" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">Open surveys in</text>
+<text x="24" y="312" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">a new window</text>
+<text x="324" y="290" font-size="17" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Browsers restrict pages</text>
+<text x="324" y="312" font-size="17" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">inside other pages</text>
+<text x="614" y="290" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">The survey is not part</text>
+<text x="614" y="312" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">of the course page</text>
+</g>
+</svg>

@@ -7,18 +7,13 @@ taken part. The connection uses LTI 1.3, the common standard for linking learnin
 
 It is a young project and has not been used by many people yet. [Deutsche Anleitung](docs/de/README.md)
 
-![Figure 1. A learner opens the activity, the learning platform sends a signed message to LimeSurvey, the learner answers the survey, and the result returns to the grade book.](docs/images/figure-1.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/figure-1-dark.svg"><img src="docs/images/figure-1-light.svg" width="100%" alt="Figure 1. Five steps between learner, learning platform and LimeSurvey. The learner opens the activity, the learning platform sends a signed message to LimeSurvey, LimeSurvey shows the survey, the learner answers, and the result returns to the grade book of the platform."></picture>
 
 *Figure 1. The learner logs in once, on the learning platform. The result returns to the grade book.*
 
 ## Design
 
-| Decision | Reason | Cost |
-|:--|:--|:--|
-| Follow the open standard only | The plugin works without code for one platform | Each platform still needs a test |
-| Store no names by default | Surveys rarely need them | Reminders by email must be switched on |
-| Hold back results of anonymous surveys | A single result could reveal a person | The grade book is updated later |
-| Open surveys in a new window | Browsers restrict pages inside other pages | The survey is not part of the course page |
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/table-design-dark.svg"><img src="docs/images/table-design-light.svg" width="100%" alt="Design decisions. The plugin follows the open standard only, so it works without code for one platform; each platform still needs a test. No names are stored by default, because surveys rarely need them; reminders by email must be switched on. Results of anonymous surveys are held back, because a single result could reveal a person; the grade book is updated later. Surveys open in a new window, because browsers restrict pages inside other pages; the survey is not part of the course page."></picture>
 
 For an anonymous survey, the platform learns only that somebody took part. Results wait until five people have finished, or another number you
 set. **When the survey closes, the remaining results are sent, even for a very small group.** Read [where this protection
