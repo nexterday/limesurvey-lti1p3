@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 322" role="img" aria-labelledby="t">
+<title id="t">Five steps between learner, learning platform and LimeSurvey. The learner opens the activity, the learning platform sends a signed message to LimeSurvey, LimeSurvey shows the survey, the learner answers, and the result returns to the grade book of the platform.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<text x="130" y="28" font-size="17" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">learner</text>
+<text x="450" y="28" font-size="17" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">learning platform</text>
+<text x="780" y="28" font-size="17" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">LimeSurvey</text>
+<path d="M130 44V314" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 6"/>
+<path d="M450 44V148" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 6"/>
+<path d="M450 268V314" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 6"/>
+<path d="M780 44V314" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 6"/>
+<text x="20" y="94" font-size="17" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">1</text>
+<path d="M138 88H431" fill="none" stroke="#1f2328" stroke-width="2.4" stroke-dasharray="9 6"/>
+<path d="M442 88l-12-6v12z" fill="#1f2328"/>
+<text x="154" y="76" font-size="17" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">opens the activity</text>
+<text x="20" y="146" font-size="17" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">2</text>
+<path d="M458 140H761" fill="none" stroke="#1f2328" stroke-width="2.4" stroke-dasharray="9 6"/>
+<path d="M772 140l-12-6v12z" fill="#1f2328"/>
+<text x="474" y="128" font-size="17" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">signed message</text>
+<text x="20" y="198" font-size="17" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">3</text>
+<path d="M772 192H149" fill="none" stroke="#1f2328" stroke-width="2.4" stroke-dasharray="9 6"/>
+<path d="M138 192l12-6v12z" fill="#1f2328"/>
+<text x="154" y="180" font-size="17" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">shows the survey</text>
+<text x="20" y="250" font-size="17" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">4</text>
+<path d="M138 244H761" fill="none" stroke="#1f2328" stroke-width="2.4" stroke-dasharray="9 6"/>
+<path d="M772 244l-12-6v12z" fill="#1f2328"/>
+<text x="154" y="232" font-size="17" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">answers</text>
+<text x="20" y="302" font-size="17" font-weight="700" fill="#0f766e" text-anchor="start" xml:space="preserve">5</text>
+<path d="M772 296H469" fill="none" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="9 6"/>
+<path d="M458 296l12-6v12z" fill="#0f766e"/>
+<text x="474" y="284" font-size="17" font-weight="700" fill="#0f766e" text-anchor="start" xml:space="preserve">result for the grade book</text>
+</g>
+</svg>
