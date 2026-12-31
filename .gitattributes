@@ -4,3 +4,4 @@
 /.github export-ignore
 /tests export-ignore
 /bin export-ignore
+/docs/images/figure-1.svg export-ignore
