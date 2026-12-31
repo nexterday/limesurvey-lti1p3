@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" role="img" aria-labelledby="t">
+<title id="t">Three steps in an anonymous survey. Four people have finished, and their results wait in LimeSurvey. The fifth person finishes. All five results are sent together, in random order.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<rect x="2" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="16" y="4" width="222" height="24" fill="#ffffff"/>
+<text x="24" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">1 four have finished</text>
+<text x="70" y="66" font-size="14" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">grade book</text>
+<rect x="20" y="76" width="100" height="106" rx="4" fill="none" stroke="#8c959f" stroke-width="2.4"/>
+<text x="30" y="95.6" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Ada</text>
+<path d="M90 91.6h18" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="30" y="114.8" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Ben</text>
+<path d="M90 110.8h18" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="30" y="134.0" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Cem</text>
+<path d="M90 130.0h18" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="30" y="153.2" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Dia</text>
+<path d="M90 149.2h18" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="30" y="172.4" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Eva</text>
+<path d="M90 168.4h18" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M127 128H161" fill="none" stroke="#8c959f" stroke-width="3" stroke-dasharray="5 6"/>
+<text x="218" y="66" font-size="14" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">LimeSurvey</text>
+<rect x="168" y="76" width="100" height="106" rx="4" fill="none" stroke="#8c959f" stroke-width="2.4"/>
+<text x="218" y="106" font-size="14" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">4 of 5</text>
+<rect x="182" y="122" width="20" height="16" fill="#0f766e"/>
+<rect x="208" y="122" width="20" height="16" fill="#0f766e"/>
+<rect x="234" y="122" width="20" height="16" fill="#0f766e"/>
+<rect x="182" y="148" width="20" height="16" fill="#0f766e"/>
+<text x="20" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Nothing is sent yet, so</text>
+<text x="20" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">nobody sees who was last.</text>
+<path d="M303 147l-12-9v18z" fill="#59636e"/>
+<rect x="308" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="322" y="4" width="222" height="24" fill="#ffffff"/>
+<text x="330" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">2 the fifth finishes</text>
+<text x="376" y="66" font-size="14" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">grade book</text>
+<rect x="326" y="76" width="100" height="106" rx="4" fill="none" stroke="#8c959f" stroke-width="2.4"/>
+<text x="336" y="95.6" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Ada</text>
+<path d="M396 91.6h18" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="336" y="114.8" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Ben</text>
+<path d="M396 110.8h18" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="336" y="134.0" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Cem</text>
+<path d="M396 130.0h18" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="336" y="153.2" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Dia</text>
+<path d="M396 149.2h18" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="336" y="172.4" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Eva</text>
+<path d="M396 168.4h18" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M433 128H467" fill="none" stroke="#8c959f" stroke-width="3" stroke-dasharray="5 6"/>
+<text x="524" y="66" font-size="14" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">LimeSurvey</text>
+<rect x="474" y="76" width="100" height="106" rx="4" fill="none" stroke="#8c959f" stroke-width="2.4"/>
+<text x="524" y="106" font-size="14" font-weight="700" fill="#0f766e" text-anchor="middle" xml:space="preserve">5 of 5</text>
+<rect x="488" y="122" width="20" height="16" fill="#0f766e"/>
+<rect x="514" y="122" width="20" height="16" fill="#0f766e"/>
+<rect x="540" y="122" width="20" height="16" fill="#0f766e"/>
+<rect x="488" y="148" width="20" height="16" fill="#0f766e"/>
+<rect x="514" y="148" width="20" height="16" fill="#0f766e"/>
+<text x="326" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Now the group is large</text>
+<text x="326" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">enough.</text>
+<path d="M609 147l-12-9v18z" fill="#59636e"/>
+<rect x="614" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="628" y="4" width="170" height="24" fill="#ffffff"/>
+<text x="636" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">3 sent together</text>
+<text x="682" y="66" font-size="14" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">grade book</text>
+<rect x="632" y="76" width="100" height="106" rx="4" fill="none" stroke="#8c959f" stroke-width="2.4"/>
+<text x="642" y="95.6" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Ada</text>
+<path d="M702 90.6l6 6 12-13" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="642" y="114.8" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Ben</text>
+<path d="M702 109.8l6 6 12-13" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="642" y="134.0" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Cem</text>
+<path d="M702 129.0l6 6 12-13" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="642" y="153.2" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Dia</text>
+<path d="M702 148.2l6 6 12-13" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="642" y="172.4" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Eva</text>
+<path d="M702 167.4l6 6 12-13" fill="none" stroke="#0f766e" stroke-width="3"/>
+<path d="M749 128H773" fill="none" stroke="#0f766e" stroke-width="3"/>
+<path d="M739 128l13-8v16z" fill="#0f766e"/>
+<text x="830" y="66" font-size="14" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">LimeSurvey</text>
+<rect x="780" y="76" width="100" height="106" rx="4" fill="none" stroke="#8c959f" stroke-width="2.4"/>
+<path d="M792 92h62" fill="none" stroke="#8c959f" stroke-width="3"/>
+<circle cx="800" cy="106" r="5.5" fill="none" stroke="#8c959f" stroke-width="2"/>
+<circle cx="820" cy="106" r="5.5" fill="none" stroke="#8c959f" stroke-width="2"/>
+<circle cx="840" cy="106" r="5.5" fill="none" stroke="#8c959f" stroke-width="2"/>
+<circle cx="860" cy="106" r="5.5" fill="none" stroke="#8c959f" stroke-width="2"/>
+<path d="M792 123h48" fill="none" stroke="#8c959f" stroke-width="3"/>
+<circle cx="800" cy="137" r="5.5" fill="none" stroke="#8c959f" stroke-width="2"/>
+<circle cx="820" cy="137" r="5.5" fill="none" stroke="#8c959f" stroke-width="2"/>
+<circle cx="840" cy="137" r="5.5" fill="none" stroke="#8c959f" stroke-width="2"/>
+<circle cx="860" cy="137" r="5.5" fill="none" stroke="#8c959f" stroke-width="2"/>
+<path d="M792 154h70" fill="none" stroke="#8c959f" stroke-width="3"/>
+<circle cx="800" cy="168" r="5.5" fill="none" stroke="#8c959f" stroke-width="2"/>
+<circle cx="820" cy="168" r="5.5" fill="none" stroke="#8c959f" stroke-width="2"/>
+<circle cx="840" cy="168" r="5.5" fill="none" stroke="#8c959f" stroke-width="2"/>
+<circle cx="860" cy="168" r="5.5" fill="none" stroke="#8c959f" stroke-width="2"/>
+<text x="632" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Moodle learns who took</text>
+<text x="632" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">part, never the answers.</text>
+</g>
+</svg>

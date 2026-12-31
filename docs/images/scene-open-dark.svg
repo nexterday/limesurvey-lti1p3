@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" role="img" aria-labelledby="t">
+<title id="t">Three steps. Ada clicks the survey in the course. It opens in LimeSurvey without a second login. When Ada has finished, the grade book shows that Ada took part.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<rect x="2" y="16" width="284" height="242" fill="none" stroke="#6e7681" stroke-width="1.6"/>
+<rect x="16" y="4" width="232" height="24" fill="#0d1117"/>
+<text x="24" y="22" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">1 click in the course</text>
+<text x="70" y="66" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle" xml:space="preserve">grade book</text>
+<rect x="20" y="76" width="100" height="106" rx="4" fill="none" stroke="#6e7681" stroke-width="2.4"/>
+<text x="30" y="102.0" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Ada</text>
+<path d="M90 98.0h18" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="30" y="134.0" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Ben</text>
+<path d="M90 130.0h18" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M26 113.0h88" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-dasharray="2 5"/>
+<text x="30" y="166.0" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Cem</text>
+<path d="M90 162.0h18" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M26 145.0h88" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-dasharray="2 5"/>
+<path d="M127 128H151" fill="none" stroke="#5eead4" stroke-width="3"/>
+<path d="M161 128l-13-8v16z" fill="#5eead4"/>
+<text x="218" y="66" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle" xml:space="preserve">LimeSurvey</text>
+<rect x="168" y="76" width="100" height="106" rx="4" fill="none" stroke="#6e7681" stroke-width="2.4"/>
+<path d="M180 92h62" fill="none" stroke="#6e7681" stroke-width="3"/>
+<circle cx="188" cy="106" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="208" cy="106" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="228" cy="106" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="248" cy="106" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<path d="M180 123h48" fill="none" stroke="#6e7681" stroke-width="3"/>
+<circle cx="188" cy="137" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="208" cy="137" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="228" cy="137" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="248" cy="137" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<path d="M180 154h70" fill="none" stroke="#6e7681" stroke-width="3"/>
+<circle cx="188" cy="168" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="208" cy="168" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="228" cy="168" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="248" cy="168" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<text x="20" y="208" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Ada opens the activity</text>
+<text x="20" y="231" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">in Moodle.</text>
+<path d="M303 147l-12-9v18z" fill="#9198a1"/>
+<rect x="308" y="16" width="284" height="242" fill="none" stroke="#6e7681" stroke-width="1.6"/>
+<rect x="322" y="4" width="98" height="24" fill="#0d1117"/>
+<text x="330" y="22" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">2 answer</text>
+<text x="376" y="66" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle" xml:space="preserve">grade book</text>
+<rect x="326" y="76" width="100" height="106" rx="4" fill="none" stroke="#6e7681" stroke-width="2.4"/>
+<text x="336" y="102.0" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Ada</text>
+<path d="M396 98.0h18" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="336" y="134.0" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Ben</text>
+<path d="M396 130.0h18" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M332 113.0h88" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-dasharray="2 5"/>
+<text x="336" y="166.0" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Cem</text>
+<path d="M396 162.0h18" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M332 145.0h88" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-dasharray="2 5"/>
+<path d="M433 128H467" fill="none" stroke="#6e7681" stroke-width="3" stroke-dasharray="5 6"/>
+<text x="524" y="66" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle" xml:space="preserve">LimeSurvey</text>
+<rect x="474" y="76" width="100" height="106" rx="4" fill="none" stroke="#6e7681" stroke-width="2.4"/>
+<path d="M486 92h62" fill="none" stroke="#6e7681" stroke-width="3"/>
+<circle cx="494" cy="106" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="514" cy="106" r="5.5" fill="#5eead4" stroke="#5eead4" stroke-width="2"/>
+<circle cx="534" cy="106" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="554" cy="106" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<path d="M486 123h48" fill="none" stroke="#6e7681" stroke-width="3"/>
+<circle cx="494" cy="137" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="514" cy="137" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="534" cy="137" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="554" cy="137" r="5.5" fill="#5eead4" stroke="#5eead4" stroke-width="2"/>
+<path d="M486 154h70" fill="none" stroke="#6e7681" stroke-width="3"/>
+<circle cx="494" cy="168" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="514" cy="168" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="534" cy="168" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="554" cy="168" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<text x="326" y="208" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">The survey opens. There</text>
+<text x="326" y="231" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">is no second login.</text>
+<path d="M609 147l-12-9v18z" fill="#9198a1"/>
+<rect x="614" y="16" width="284" height="242" fill="none" stroke="#6e7681" stroke-width="1.6"/>
+<rect x="628" y="4" width="181" height="24" fill="#0d1117"/>
+<text x="636" y="22" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">3 it is recorded</text>
+<text x="682" y="66" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle" xml:space="preserve">grade book</text>
+<rect x="632" y="76" width="100" height="106" rx="4" fill="none" stroke="#6e7681" stroke-width="2.4"/>
+<text x="642" y="102.0" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">Ada</text>
+<path d="M702 97.0l6 6 12-13" fill="none" stroke="#5eead4" stroke-width="3"/>
+<text x="642" y="134.0" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Ben</text>
+<path d="M702 130.0h18" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M638 113.0h88" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-dasharray="2 5"/>
+<text x="642" y="166.0" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Cem</text>
+<path d="M702 162.0h18" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M638 145.0h88" fill="none" stroke="#6e7681" stroke-width="1.2" stroke-dasharray="2 5"/>
+<path d="M749 128H773" fill="none" stroke="#5eead4" stroke-width="3"/>
+<path d="M739 128l13-8v16z" fill="#5eead4"/>
+<text x="830" y="66" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle" xml:space="preserve">LimeSurvey</text>
+<rect x="780" y="76" width="100" height="106" rx="4" fill="none" stroke="#6e7681" stroke-width="2.4"/>
+<path d="M792 92h62" fill="none" stroke="#6e7681" stroke-width="3"/>
+<circle cx="800" cy="106" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="820" cy="106" r="5.5" fill="#5eead4" stroke="#5eead4" stroke-width="2"/>
+<circle cx="840" cy="106" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="860" cy="106" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<path d="M792 123h48" fill="none" stroke="#6e7681" stroke-width="3"/>
+<circle cx="800" cy="137" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="820" cy="137" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="840" cy="137" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="860" cy="137" r="5.5" fill="#5eead4" stroke="#5eead4" stroke-width="2"/>
+<path d="M792 154h70" fill="none" stroke="#6e7681" stroke-width="3"/>
+<circle cx="800" cy="168" r="5.5" fill="#5eead4" stroke="#5eead4" stroke-width="2"/>
+<circle cx="820" cy="168" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="840" cy="168" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<circle cx="860" cy="168" r="5.5" fill="none" stroke="#6e7681" stroke-width="2"/>
+<text x="632" y="208" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">The grade book shows</text>
+<text x="632" y="231" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">that Ada took part.</text>
+</g>
+</svg>
